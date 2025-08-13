@@ -35,6 +35,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# Project documentation
+PROJECT_DESCRIPTION.md
+
 # IDE
 .vscode/
 .idea/
